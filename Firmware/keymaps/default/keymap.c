@@ -18,16 +18,16 @@ const uint16_t PROGMEM keymaps[][4][5] = {
      * └───┴───┴───┴───┘
      */
     [0] = LAYOUT (
-        KC_P7,   KC_P8,   KC_P9,   KC_PSLS, KC_MPLY,
-        KC_P4,   KC_P5,   KC_P6,   KC_PAST,
-        KC_P1,   KC_P2,   KC_P3,   KC_PMNS,
-        KC_P0,   KC_PDOT, KC_PENT, KC_PPLS
+        KC_7,   KC_8,   KC_9,   KC_SLSH, KC_TAB,
+        KC_4,   KC_5,   KC_6,   S(KC_8),
+        KC_1,   KC_2,   KC_3,   KC_MINS,
+        KC_0,   KC_DOT, KC_ENT, S(KC_EQL)
     )
 };
 
 
 const uint16_t PROGMEM encoder_map[][1][2] = {
-    [0] = { ENCODER_CCW_CW(KC_VOLD, KC_VOLU) }
+    [0] = { ENCODER_CCW_CW(KC_VOLU, KC_VOLD) }
 };
 
 

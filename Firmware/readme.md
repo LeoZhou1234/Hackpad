@@ -1,22 +1,7 @@
-# Hackpad
+# hackpad_v1
 
-Hackpad for Hack Club Blueprint  
+Hackpad for Hack Club Blueprint
 Keyboard Maintainer: [Leo Zhou](https://github.com/LeoZhou1234)
-
-Keymap:
-```            
-            ┌───┐
-            │Vol│
-┌───┬───┬───┼───┤
-│ 7 │ 8 │ 9 │ / │
-├───┼───┼───┼───┤
-│ 4 │ 5 │ 6 │ * │
-├───┼───┼───┼───┤
-│ 1 │ 2 │ 3 │ - │
-├───┼───┼───┼───┤
-│ 0 │ . │Ent│ + │
-└───┴───┴───┴───┘
-```
 
 Make example for this keyboard (after setting up your build environment):
 
