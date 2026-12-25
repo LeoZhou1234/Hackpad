@@ -12,7 +12,7 @@ My submission for Hack Club Blueprint.<br>
 
 
 ## Case ##
-The case consists of 3 parts: the top, bottom, and switch plate. 
+The case consists of three parts: the top, bottom, and switch plate. 
 The three parts are secured with M3x16mm bolts and heat set inserts. Refer to the images below for assembly.
 Designed in Onshape.<br>
 ![exploded view of the hackpad](./Images/hackpadExploded.png)
@@ -28,7 +28,7 @@ Designed in KiCad.<br>
 ![image of the pcb](./Images/pcb.png)
 
 ## Firmware ##
-The firmware is QMK. It is currently configured as a numpad.
+The firmware is QMK. The keymap is currently configured as a numpad.
 
 ```            
             ┌───┐
@@ -43,19 +43,21 @@ The firmware is QMK. It is currently configured as a numpad.
 │ 0 │ . │Ent│ + │
 └───┴───┴───┴───┘
 ```
-The rotary encoder is located where `vol` is. It works as volume control when rotated (CW - Vol Up / CCW - Vol Down), and can play/pause wehen pressed.<br>
+The rotary encoder is located where `vol` is. It works as volume control when rotated (CW - Vol Up / CCW - Vol Down), and can play/pause when pressed.<br>
 
 ## BOM ##
 
 - 4x M3x16mm SCHS Bolts
 - 4x M3x⌀5mmx4mm Heat Set Inserts
 - 16x Cherry MX Style Switches
+- 16x 1U Keycaps
 - 1x EC11 Rotary Encoder
+- 1x 3D Printed Knob 
 - 17x 1N4148 DO-35 Diodes
 - 1x Seeed Studio XIAO RP2040
+- 1x PCB
 - 1x 3D Printed Case
     - Case Top
     - Case Bottom
     - Switch Plate
-- 1x 3D Printed Knob 
 
