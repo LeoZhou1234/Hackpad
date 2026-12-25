@@ -43,7 +43,7 @@ The firmware is QMK. The keymap is currently configured as a numpad.
 │ 0 │ . │Ent│ + │
 └───┴───┴───┴───┘
 ```
-The rotary encoder is located where `vol` is. It works as volume control when rotated (CW - Vol Up / CCW - Vol Down), and can play/pause when pressed.<br>
+The rotary encoder is located where `vol` is. It works as volume control when rotated (CW - Vol Up / CCW - Vol Down). Also functions as a tab key when pressed.<br>
 
 ## BOM ##
 
