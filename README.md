@@ -6,7 +6,7 @@ My submission for Hack Club Blueprint.<br>
 ## Features ##
 - 16 keys arranged in a 4x4 matrix
 - Rotary encoder for volume control
-- Rotary encoder doubles as a play/pause button
+- Rotary encoder doubles as an additional key
 - USB-C connectivity
 - 3D Printed Case
 
@@ -43,7 +43,7 @@ The firmware is QMK. The keymap is currently configured as a numpad.
 │ 0 │ . │Ent│ + │
 └───┴───┴───┴───┘
 ```
-The rotary encoder is located where `vol` is. It works as volume control when rotated (CW - Vol Up / CCW - Vol Down). Also functions as a tab key when pressed.<br>
+The rotary encoder is located where `vol` is. It works as volume control when rotated (CW - Vol Up / CCW - Vol Down). The encoder is also configured to function as a tab key when pressed.<br>
 
 ## BOM ##
 
